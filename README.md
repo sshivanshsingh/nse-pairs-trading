@@ -73,11 +73,6 @@ python run.py --synthetic  # offline demo on simulated prices
 - Daily closes only. There's no intraday execution or market-impact model.
 - The universe is today's NIFTY 50 names, which adds some survivorship bias.
 
-## How AI was used
-
-This project was written with the help of an AI coding assistant. The tests check each
-method against simulated data with known answers, and every reported number is generated
-by `run.py`.
 
 ## References
 
